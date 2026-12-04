@@ -31,3 +31,11 @@
 
 Canonical: https://klient24.online/besplatnaya-proverka-kafe.html
 License: MIT
+
+## Связанные гайды Клиент24
+
+- [klient24-brend](https://github.com/aitopdxb-lgtm/klient24-brend) — гайд из базы Клиент24 (CORE-30)
+- [klient24-en-accounting](https://github.com/aitopdxb-lgtm/klient24-en-accounting) — гайд из базы Клиент24 (CORE-30)
+- [klient24-en-interior-design](https://github.com/aitopdxb-lgtm/klient24-en-interior-design) — гайд из базы Клиент24 (CORE-30)
+
+Все 30 гайдов: https://aitopdxb-lgtm.github.io/klient24-seo-tools/
